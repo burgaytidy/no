@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Selia - Cuida tu salud mental</title>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+	<style>
+		body {
+			margin: 0;
+			font-family: 'Montserrat', Arial, sans-serif;
+			background: #fff;
+			color: #222;
+		}
+		.navbar {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			padding: 32px 60px 0 60px;
+		}
+		.navbar-left {
+			display: flex;
+			align-items: center;
+		}
+		.logo {
+			height: 48px;
+			margin-right: 24px;
+		}
+		.navbar-links {
+			display: flex;
+			gap: 32px;
+			font-size: 16px;
+		}
+		.navbar-links a {
+			text-decoration: none;
+			color: #5f5f5f;
+			font-weight: 600;
+			transition: color 0.2s;
+		}
+		.navbar-links a:hover {
+			color: #7c4dff;
+		}
+		.navbar-right {
+			display: flex;
+			gap: 16px;
+		}
+		.btn {
+			padding: 12px 32px;
+			border: none;
+			border-radius: 10px;
+			font-size: 18px;
+			font-weight: 700;
+			cursor: pointer;
+			box-shadow: 0 4px 16px 0 rgba(124,77,255,0.10);
+			transition: background 0.2s, color 0.2s;
+		}
+		.btn-outline {
+			background: #fff;
+			color: #7c4dff;
+			border: 2px solid #e0d7fa;
+		}
+		.btn-primary {
+			background: linear-gradient(90deg, #7c4dff 0%, #a084e8 100%);
+			color: #fff;
+		}
+		.hero {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			position: relative;
+			padding: 40px 0 0 0;
+		}
+		.hero-content {
+			text-align: center;
+			max-width: 700px;
+			margin: 0 auto;
+			z-index: 2;
+		}
+		.hero-title {
+			font-size: 3.2rem;
+			font-weight: 700;
+			color: #7c4dff;
+			margin-bottom: 16px;
+			line-height: 1.1;
+		}
+		.hero-subtitle {
+			font-size: 1.2rem;
+			color: #444;
+			margin-bottom: 32px;
+		}
+		.hero-btn {
+			margin-top: 16px;
+		}
+		.phone-mockup {
+			position: absolute;
+			top: 40px;
+			width: 260px;
+			z-index: 1;
+		}
+		.phone-left {
+			left: 0;
+			transform: rotate(-15deg);
+		}
+		.phone-right {
+			right: 0;
+			transform: rotate(15deg);
+		}
+		.hero-bg {
+			position: absolute;
+			left: 50%;
+			top: 0;
+			transform: translateX(-50%);
+			width: 900px;
+			height: 400px;
+			background: radial-gradient(circle, #e0d7fa 0%, #fff 80%);
+			z-index: 0;
+			border-radius: 50%;
+		}
+		.stats-section {
+			background: #f3edfc;
+			padding: 40px 0 24px 0;
+			display: flex;
+			justify-content: center;
+			gap: 80px;
+			margin-top: 60px;
+		}
+		.stat {
+			text-align: center;
+		}
+		.stat-value {
+			color: #7c4dff;
+			font-size: 1.5rem;
+			font-weight: 700;
+		}
+		.stat-label {
+			color: #444;
+			font-size: 1rem;
+			margin-top: 4px;
+		}
+		.stat-rating {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: 8px;
+			margin-top: 8px;
+		}
+		.stat-rating .star {
+			color: #ffd600;
+			font-size: 1.3rem;
+		}
+		.stat-rating .users {
+			display: flex;
+			align-items: center;
+		}
+		.stat-rating .users img {
+			width: 32px;
+			height: 32px;
+			border-radius: 50%;
+			border: 2px solid #fff;
+			margin-left: -10px;
+			box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+		}
+		@media (max-width: 1100px) {
+			.phone-mockup { display: none; }
+			.hero-bg { width: 100vw; }
+		}
+		@media (max-width: 700px) {
+			.navbar, .stats-section { flex-direction: column; gap: 16px; padding: 24px 10px 0 10px; }
+			.hero-content { padding: 0 10px; }
+		}
+	</style>
+</head>
+<body>
+	<nav class="navbar">
+		<div class="navbar-left">
+			<img src="https://i.imgur.com/6o5Vw1v.png" alt="Selia Logo" class="logo">
+			<div class="navbar-links">
+				<a href="#">Psicólogos y Especialistas</a>
+				<a href="#">Blog</a>
+				<a href="#">Recursos</a>
+				<a href="#">Programas</a>
+				<a href="#" style="color:#7c4dff;font-weight:700;">Haz parte de Selia</a>
+				<a href="#">Para empresas</a>
+			</div>
+		</div>
+        <!-- No image logos, just buttons remain -->	<button class="btn btn-outline">Iniciar sesión</button>
+			<button class="btn btn-primary">Crear cuenta</button>
+		</div>
+	</nav>
+	<section class="hero">
+		<div class="hero-bg"></div>
+		<img src="https://i.imgur.com/8QwQv8A.png" alt="Phone Left" class="phone-mockup phone-left">
+		<div class="hero-content">
+			<h1 class="hero-title">Cuida tu salud mental con<br>apoyo profesional</h1>
+			<div class="hero-subtitle">En Selia encuentras terapia psicológica online, segura y accesible, desde cualquier lugar. Agenda sesiones en línea con especialistas validados y empieza tu proceso de bienestar hoy mismo.</div>
+			<div class="hero-btn">
+				<button class="btn btn-primary" style="font-size: 22px; padding: 18px 40px;">Regístrate Gratis</button>
+			</div>
+		</div>
+		<img src="https://i.imgur.com/8QwQv8A.png" alt="Phone Right" class="phone-mockup phone-right">
+	</section>
+	<section class="stats-section">
+		<div class="stat">
+			<div class="stat-value">+ 150k</div>
+			<div class="stat-label">Sesiones realizadas</div>
+		</div>
+		<div class="stat">
+			<div class="stat-value">+ 20k</div>
+			<div class="stat-label">Personas han<br>confiado en Selia</div>
+		</div>
+		<div class="stat">
+			<div class="stat-value">+ 450</div>
+			<div class="stat-label">Especialistas<br>certificados</div>
+		</div>
+		<div class="stat">
+			<div class="stat-rating">
+				<div class="users">
+					<img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User1">
+					<img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User2">
+					<img src="https://randomuser.me/api/portraits/men/45.jpg" alt="User3">
+				</div>
+				<span class="star">★</span>
+				<span style="font-weight:700; color:#7c4dff;">4.9 / 5</span>
+			</div>
+			<div class="stat-label" style="margin-top:2px;">En satisfacción de los usuarios</div>
+		</div>
+	</section>
+</body>
+</html>
